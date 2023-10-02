@@ -1,3 +1,0 @@
-# TEAM MEMBER'S
-
-|SL.NO | NAME | SRN.NO | PHOTO|
