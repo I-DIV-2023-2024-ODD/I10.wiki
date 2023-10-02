@@ -1,5 +1,5 @@
 # MENTOR:- PROF.AMEY MUCHANDI
-# TEAM MEMBER'S
+##  TEAM MEMBER'S
 |SL.NO | NAME | ROLL.NO |HOBBIES | PHOTO|
 |-----|-------|---------|------|-------|
 |1    |ROHAN GADAD|938|PLAYING GAMES, WATCHING MOVIES|     |
