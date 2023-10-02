@@ -1,3 +1,2 @@
 # TEAM MEMBER'S
-
-|NO.|NAME|SRN.NO|PHOTO|
+|no. |name |srn.no |photo |
