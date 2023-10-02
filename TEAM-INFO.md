@@ -1,3 +1,3 @@
 # TEAM MEMBER'S
-|no. |name |rollno |photo |
-|1 |rohan gadad|38|
+|SL.NO | NAME | ROLL.NO | PHOTO|
+|-----|-------|---------|------|
