@@ -1,3 +1,0 @@
-# NEED STATEMENT
-
-A Belagavi 
