@@ -2,7 +2,7 @@
 ##  TEAM MEMBER'S
 |SL.NO | NAME | ROLL.NO |HOBBIES | PHOTO|
 |-----|-------|---------|------|---|
-|1    |ROHAN GADAD|938|PLAYING GAMES, WATCHING MOVIES|![image](https://github.com/I-DIV-2023-2024-ODD/I10/assets/146096739/1cc86eab-11f4-4aa3-97ad-93095b5e584e)|
-|2    |BHOOMI PRASAD|914|dancing,singing,fasion|[image](https://github.com/I-DIV-2023-2024-ODD/I10/assets/146096739/0c183ab3-1844-44f8-a75b-7623453d0d89)|
+|1    |ROHAN GADAD|938|PLAYING GAMES, WATCHING MOVIES|![image](https://github.com/I-DIV-2023-2024-ODD/I10/assets/146096739/d5070d8b-80b9-43da-8c99-36c5812421af)|
+|2    |BHOOMI PRASAD|914|DANCING,SINGING,FASHION DESIGN|![image](https://github.com/I-DIV-2023-2024-ODD/I10/assets/146096739/8ff68c03-79da-4fc8-a634-49b9ed35da23)|
 |3    |ADITYA DESHPANDE|924  |      |        |
 |4    |ADARSH KAKATKAR |955|PLAYING GAMES, WATCHING MOVIES |         |
