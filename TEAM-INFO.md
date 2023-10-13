@@ -3,6 +3,6 @@
 |SL.NO | NAME | ROLL.NO |HOBBIES | PHOTO|
 |-----|-------|---------|------|---|
 |1    |ROHAN GADAD|938|PLAYING GAMES, WATCHING MOVIES|![image](https://github.com/I-DIV-2023-2024-ODD/I10/assets/146096739/1cc86eab-11f4-4aa3-97ad-93095b5e584e)|
-|2    |BHOOMI PRASAD|914|      |       |
+|2    |BHOOMI PRASAD|914|dancing,singing,fasion|[Uploading image.png…]()|
 |3    |ADITYA DESHPANDE|924  |      |        |
 |4    |ADARSH KAKATKAR |955|PLAYING GAMES, WATCHING MOVIES |         |
